@@ -1,4 +1,24 @@
-## Getting Started
+## Video Player (ffplay)
+
+<sup>by BoboTraX</sup>
+
+*A fully featured video player for Onion.*
+
+<p align="center">
+<a href="https://github.com/bobotrax/ffplay_Miyoo/releases"><img title="ffplay by BoboTraX" width="280px" src="https://user-images.githubusercontent.com/98862735/189464772-0a1ec06b-9b54-451f-8c69-b2ea4fb31b93.png" /><br/>Get it here</a>
+</p>
+
+Improving on the [Steward-fu release](https://steward-fu.github.io/website/handheld/miyoo-mini/parasyte_build_ffplay.htm), the dependency on Parasyte is now removed with necessary libraries included.  
+Many formats are supported, after a few tests a little everything below 1080p is supported. The easiest way is to test!
+### Installation :
+- Download the [latest version of ffplay](https://github.com/bobotrax/ffplay_Miyoo/releases) from the release page.
+- Extract the contents of the archive to the root of the SD card.
+- Place your videos in the `Videos` folder (Media/Videos), you can create Subfolders can be used inside your Videos folders but ONLY one level deep (i.e. Media/Videos/DargonBall).
+### Usage :
+A new `Videos` item is now available in `Games` your videos will be accessible there.<br/>
+You can delete a video with the <kbd>SELECT</kbd> key and click on `Delete`.<br/>
+If you don't see your videos think to refresh the list with the key <kbd>SELECT</kbd> on the `Videos` item as for the `ROMS`.
+<p>&nbsp;</p>
 <table align="center">
 <thead>
 <tr>
@@ -57,7 +77,7 @@
 </tr>
 <tr>
 <td><kbd>START</kbd></td>
-<td>Full screen</td>
+<td>Full screen / 16:9</td>
 </tr>
 <tr>
 <td><kbd>SELECT</kbd></td>
@@ -68,4 +88,3 @@
 <td>Save and leave</td>
 </tr>
 </tbody>
-<tr><td colspan=2><hr/></td></tr>
