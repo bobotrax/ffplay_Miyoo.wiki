@@ -1,11 +1,10 @@
 ## Video Player (ffplay)
-
 <sup>by BoboTraX</sup>
 
 *A fully featured video player for Onion.*
 
 <p align="center">
-<a href="https://github.com/bobotrax/ffplay_Miyoo/releases"><img title="ffplay by BoboTraX" width="280px" src="https://user-images.githubusercontent.com/98862735/189464772-0a1ec06b-9b54-451f-8c69-b2ea4fb31b93.png" /><br/>Get it here</a>
+  <img src="https://user-images.githubusercontent.com/17168896/193084909-ec97ca37-3b0f-4433-a240-2ccc62421671.gif" alt="animated" />
 </p>
 
 Improving on the [Steward-fu release](https://steward-fu.github.io/website/handheld/miyoo-mini/parasyte_build_ffplay.htm), the dependency on Parasyte is now removed with necessary libraries included.  
@@ -88,3 +87,9 @@ If you don't see your videos think to refresh the list with the key <kbd>SELECT<
 <td>Save and leave</td>
 </tr>
 </tbody>
+</table>
+
+### How to force 16:9 startup :
+Rename the file Emu/ffplay/bin/ffplay to Emu/ffplay/bin/ffplay_4_3<br/>
+Then<br/>
+Rename the file Emu/ffplay/bin/ffplay_16_9 to Emu/ffplay/bin/ffplay<br/>
